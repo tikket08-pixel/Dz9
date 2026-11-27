@@ -12,3 +12,4 @@
 /Users/kirill_2008/Dz/Dz9/obj/Debug/net10.0/Dz9.pdb
 /Users/kirill_2008/Dz/Dz9/obj/Debug/net10.0/Dz9.genruntimeconfig.cache
 /Users/kirill_2008/Dz/Dz9/obj/Debug/net10.0/ref/Dz9.dll
+/Users/kirill_2008/Dz/Dz9/obj/Debug/net10.0/Dz9.sourcelink.json

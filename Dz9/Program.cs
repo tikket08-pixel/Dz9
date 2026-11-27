@@ -10,6 +10,7 @@ namespace Dz9
         }
         class ACipher : ICipher
         {
+            
             private int shift;
 
             public ACipher(int shift)
